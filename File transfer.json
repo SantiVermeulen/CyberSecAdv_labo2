@@ -1,0 +1,1671 @@
+{
+  "version": "2.5.0",
+  "summary": {
+    "title": "Cyber Security Advanced Labo 2",
+    "owner": "Santi",
+    "description": "",
+    "id": 0
+  },
+  "detail": {
+    "contributors": [],
+    "diagrams": [
+      {
+        "id": 0,
+        "title": "File transfer",
+        "diagramType": "STRIDE",
+        "placeholder": "New STRIDE diagram description",
+        "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+        "version": "2.5.0",
+        "cells": [
+          {
+            "position": {
+              "x": 1145,
+              "y": 375.0000000000016
+            },
+            "size": {
+              "width": 470,
+              "height": 290
+            },
+            "attrs": {
+              "label": {
+                "text": "Server Data Center"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "zIndex": -1,
+            "id": "3e97278c-fe6b-4133-9d5d-f277ad626639",
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Server Data Center",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false
+            }
+          },
+          {
+            "position": {
+              "x": 229.99999999999955,
+              "y": 375.0000000000016
+            },
+            "size": {
+              "width": 450,
+              "height": 290
+            },
+            "attrs": {
+              "label": {
+                "text": "Senders Netwerk"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "zIndex": -1,
+            "id": "30f3d1d6-f241-431d-b212-405edc987bb4",
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Senders Netwerk",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false
+            }
+          },
+          {
+            "position": {
+              "x": 2180,
+              "y": 345.0000000000016
+            },
+            "size": {
+              "width": 670,
+              "height": 320
+            },
+            "attrs": {
+              "label": {
+                "text": "Receivers Netwerk"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "zIndex": -1,
+            "id": "d681bdce-b957-44e2-9614-34a5ab50b637",
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Receivers Netwerk",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false
+            }
+          },
+          {
+            "position": {
+              "x": 190.99999999999773,
+              "y": 305.0000000000016
+            },
+            "size": {
+              "width": 2720,
+              "height": 430
+            },
+            "attrs": {
+              "label": {
+                "text": "Internet"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "zIndex": -1,
+            "id": "ef1ede18-9d6b-4d8e-ad64-bb2cc56ee4cb",
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Internet",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false
+            }
+          },
+          {
+            "position": {
+              "x": 258.75,
+              "y": 520.0000000000016
+            },
+            "size": {
+              "width": 112.5,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Sender"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "zIndex": 0,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "09797891-120c-427d-8ebc-cc28821a0b98"
+                },
+                {
+                  "group": "right",
+                  "id": "9eb122b3-e05c-4ece-8c1c-ac27db747a4f"
+                },
+                {
+                  "group": "bottom",
+                  "id": "bb91fa1b-da35-41f3-bd61-98682f6d5bc5"
+                },
+                {
+                  "group": "left",
+                  "id": "c1535913-ab48-436b-940e-f4f64ca07ae8"
+                }
+              ]
+            },
+            "id": "1133a96c-6ce2-4043-87c4-5bc65c6afe91",
+            "data": {
+              "type": "tm.Actor",
+              "name": "Sender",
+              "description": "",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 2569,
+              "y": 490.0000000000016
+            },
+            "size": {
+              "width": 112.5,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Receiver"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "zIndex": 1,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "09797891-120c-427d-8ebc-cc28821a0b98"
+                },
+                {
+                  "group": "right",
+                  "id": "9eb122b3-e05c-4ece-8c1c-ac27db747a4f"
+                },
+                {
+                  "group": "bottom",
+                  "id": "bb91fa1b-da35-41f3-bd61-98682f6d5bc5"
+                },
+                {
+                  "group": "left",
+                  "id": "c1535913-ab48-436b-940e-f4f64ca07ae8"
+                }
+              ]
+            },
+            "id": "844d37bd-cf0c-484e-8e30-ff73babbb453",
+            "data": {
+              "type": "tm.Actor",
+              "name": "Receiver",
+              "description": "",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 445,
+              "y": 510.0000000000016
+            },
+            "size": {
+              "width": 100,
+              "height": 80
+            },
+            "attrs": {
+              "text": {
+                "text": "Client \nApplication"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "zIndex": 2,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "cf8c781c-7aab-49d3-b984-5df4d8c78319"
+                },
+                {
+                  "group": "right",
+                  "id": "4471a26d-ec66-43b1-a355-8e71d6e48cb0"
+                },
+                {
+                  "group": "bottom",
+                  "id": "b651522f-dbf6-49cc-8216-52f6292b54b3"
+                },
+                {
+                  "group": "left",
+                  "id": "4a3db088-a88f-46c6-b88e-deacebd00e98"
+                }
+              ]
+            },
+            "id": "f547324c-8a2f-4f57-ab9e-1da5465e85b6",
+            "data": {
+              "type": "tm.Process",
+              "name": "Client \nApplication",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 1340,
+              "y": 500.0000000000016
+            },
+            "size": {
+              "width": 80,
+              "height": 70
+            },
+            "attrs": {
+              "text": {
+                "text": "File Server"
+              },
+              "body": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "zIndex": 3,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "cf8c781c-7aab-49d3-b984-5df4d8c78319"
+                },
+                {
+                  "group": "right",
+                  "id": "4471a26d-ec66-43b1-a355-8e71d6e48cb0"
+                },
+                {
+                  "group": "bottom",
+                  "id": "b651522f-dbf6-49cc-8216-52f6292b54b3"
+                },
+                {
+                  "group": "left",
+                  "id": "4a3db088-a88f-46c6-b88e-deacebd00e98"
+                }
+              ]
+            },
+            "id": "8b8202b2-c52f-4ada-9208-2604b9ca05d7",
+            "data": {
+              "type": "tm.Process",
+              "name": "File Server",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": [
+                {
+                  "id": "49cb8c79-03ed-4c70-afff-4016952525ff",
+                  "title": "Inbreken op de server via softwarekwetsbaarheid",
+                  "status": "Open",
+                  "severity": "Critical",
+                  "type": "Elevation of privilege",
+                  "description": "Een aanvaller vindt en misbruikt een kwetsbaarheid (bv. een bug, verouderde software, foute configuratie) in de serversoftware. Hiermee verkrijgt de aanvaller ongeautoriseerde toegang en vaak volledige controle over de server, wat hem toegang geeft tot alle data.",
+                  "mitigation": "1. Regelmatig Patchen en Updaten: Houd alle serversoftware continu up-to-date met de laatste beveiligingsupdates.\n\n2. Principle of Least Privilege: Draai de serverapplicatie onder een gebruikersaccount met minimale rechten, zodat een kwetsbaarheid niet meteen tot volledige systeemcontrole leidt.\n\n3. Security Hardening & Firewall: Beveilig de serverconfiguratie en beperk de netwerktoegang via een firewall om de attack surface te verkleinen.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 9,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 1
+              }
+            }
+          },
+          {
+            "position": {
+              "x": 2308,
+              "y": 480.0000000000016
+            },
+            "size": {
+              "width": 100,
+              "height": 80
+            },
+            "attrs": {
+              "text": {
+                "text": "Client \nApplication"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "zIndex": 4,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "cf8c781c-7aab-49d3-b984-5df4d8c78319"
+                },
+                {
+                  "group": "right",
+                  "id": "4471a26d-ec66-43b1-a355-8e71d6e48cb0"
+                },
+                {
+                  "group": "bottom",
+                  "id": "b651522f-dbf6-49cc-8216-52f6292b54b3"
+                },
+                {
+                  "group": "left",
+                  "id": "4a3db088-a88f-46c6-b88e-deacebd00e98"
+                }
+              ]
+            },
+            "id": "d16bb34a-aca9-42d3-a4f7-047e3024f370",
+            "data": {
+              "type": "tm.Process",
+              "name": "Client \nApplication",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 1320,
+              "y": 404
+            },
+            "size": {
+              "width": 120,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Server Storage"
+              },
+              "topLine": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "ca48f8c8-25c5-45c9-95aa-645be711a99a"
+                },
+                {
+                  "group": "right",
+                  "id": "07824034-dfcc-46c2-bc22-b57a3c0bbf46"
+                },
+                {
+                  "group": "bottom",
+                  "id": "3b7663a7-7f7c-4863-a552-4de4e6c63c06"
+                },
+                {
+                  "group": "left",
+                  "id": "1966f374-88b5-412f-bfbc-a5802d621bb0"
+                }
+              ]
+            },
+            "id": "b7e4e8cc-46c7-44f4-8ed2-64a18c95e80d",
+            "data": {
+              "type": "tm.Store",
+              "name": "Server Storage",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isALog": false,
+              "isEncrypted": false,
+              "isSigned": false,
+              "storesCredentials": false,
+              "storesInventory": false,
+              "threats": [
+                {
+                  "id": "ccdc6f25-018a-4605-b6d1-2f162ee0bbfa",
+                  "title": "Inzien van opgeslagen bestanden op de server",
+                  "status": "Open",
+                  "severity": "Critical",
+                  "type": "Information disclosure",
+                  "description": "Het bestand wordt onversleuteld opgeslagen in de server storage. Iedereen met toegang tot de server zoals een systeembeheerder of een aanvaller die is binnengedrongen kan de bestanden direct openen en de inhoud ervan lezen. Dit is een fundamentele zwakte van een centrale opslag zonder E2EE.",
+                  "mitigation": "1. Encryptie at Rest: Versleutel de bestanden op de harde schijf van de server. Dit beschermt tegen fysieke diefstal van de hardware, maar niet tegen een beheerder of aanvaller met actieve toegang tot de server.\n\n2. End-to-End Encryptie (E2EE): De enige sluitende mitigatie. Omdat het bestand versleuteld aankomt op de server, is de opgeslagen data volstrekt onbruikbaar voor iedereen zonder de decryptiesleutel.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 8,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 1,
+                "denialOfService": 0
+              }
+            }
+          },
+          {
+            "position": {
+              "x": 255,
+              "y": 404
+            },
+            "size": {
+              "width": 120,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Local Storage"
+              },
+              "topLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "zIndex": 6,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "ca48f8c8-25c5-45c9-95aa-645be711a99a"
+                },
+                {
+                  "group": "right",
+                  "id": "07824034-dfcc-46c2-bc22-b57a3c0bbf46"
+                },
+                {
+                  "group": "bottom",
+                  "id": "3b7663a7-7f7c-4863-a552-4de4e6c63c06"
+                },
+                {
+                  "group": "left",
+                  "id": "1966f374-88b5-412f-bfbc-a5802d621bb0"
+                }
+              ]
+            },
+            "id": "8f389755-7951-4079-9e3a-e6c29715d285",
+            "data": {
+              "type": "tm.Store",
+              "name": "Local Storage",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isALog": false,
+              "isEncrypted": false,
+              "isSigned": false,
+              "storesCredentials": false,
+              "storesInventory": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 2565.25,
+              "y": 375.0000000000016
+            },
+            "size": {
+              "width": 120,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Local Storage"
+              },
+              "topLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "zIndex": 7,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "ca48f8c8-25c5-45c9-95aa-645be711a99a"
+                },
+                {
+                  "group": "right",
+                  "id": "07824034-dfcc-46c2-bc22-b57a3c0bbf46"
+                },
+                {
+                  "group": "bottom",
+                  "id": "3b7663a7-7f7c-4863-a552-4de4e6c63c06"
+                },
+                {
+                  "group": "left",
+                  "id": "1966f374-88b5-412f-bfbc-a5802d621bb0"
+                }
+              ]
+            },
+            "id": "3775ebe3-41e8-4d73-98d0-971cb3ee57c3",
+            "data": {
+              "type": "tm.Store",
+              "name": "Local Storage",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isALog": false,
+              "isEncrypted": false,
+              "isSigned": false,
+              "storesCredentials": false,
+              "storesInventory": false,
+              "threats": []
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Initiates Upload",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Initiates Upload"
+            ],
+            "id": "e8a890e9-70ed-4833-a517-98184e7ab48d",
+            "source": {
+              "cell": "1133a96c-6ce2-4043-87c4-5bc65c6afe91",
+              "port": "9eb122b3-e05c-4ece-8c1c-ac27db747a4f"
+            },
+            "target": {
+              "cell": "f547324c-8a2f-4f57-ab9e-1da5465e85b6",
+              "port": "4a3db088-a88f-46c6-b88e-deacebd00e98"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Writes file to disk",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Writes file to disk"
+            ],
+            "id": "4acb2d33-b97e-465a-8053-e4b5ac009aee",
+            "source": {
+              "x": 1380,
+              "y": 500
+            },
+            "target": {
+              "cell": "b7e4e8cc-46c7-44f4-8ed2-64a18c95e80d",
+              "port": "3b7663a7-7f7c-4863-a552-4de4e6c63c06"
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Initiates Dowload",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Initiates Dowload"
+            ],
+            "id": "b712b2f2-26fa-475c-9f09-ee281a9af789",
+            "source": {
+              "cell": "844d37bd-cf0c-484e-8e30-ff73babbb453",
+              "port": "c1535913-ab48-436b-940e-f4f64ca07ae8"
+            },
+            "target": {
+              "cell": "d16bb34a-aca9-42d3-a4f7-047e3024f370",
+              "port": "4471a26d-ec66-43b1-a355-8e71d6e48cb0"
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Writes File to Disk",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Writes File to Disk"
+            ],
+            "id": "f72bf9d3-93ab-4e69-b3ee-f8e0d635d149",
+            "source": {
+              "x": 310,
+              "y": 520
+            },
+            "target": {
+              "cell": "8f389755-7951-4079-9e3a-e6c29715d285",
+              "port": "3b7663a7-7f7c-4863-a552-4de4e6c63c06"
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Writes File To Disk",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Writes File To Disk"
+            ],
+            "id": "86cb1b1f-2839-45f7-9d5f-349e653aea86",
+            "source": {
+              "cell": "844d37bd-cf0c-484e-8e30-ff73babbb453",
+              "port": "09797891-120c-427d-8ebc-cc28821a0b98"
+            },
+            "target": {
+              "cell": "3775ebe3-41e8-4d73-98d0-971cb3ee57c3",
+              "port": "3b7663a7-7f7c-4863-a552-4de4e6c63c06"
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "4. Dowloads File",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [
+                {
+                  "id": "feea1c89-a101-4032-9cb5-1768f0da95ec",
+                  "title": "Afluisteren van bestandsinhoud",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "Zonder een versleutelde verbinding (zoals TLS) wordt de volledige inhoud van het bestand als leesbare data over het internet verstuurd tijdens de upload en download. Een aanvaller kan dit verkeer passief afluisteren en een kopie van het bestand bemachtigen.",
+                  "mitigation": "1. Transport Layer Security (TLS): Door de volledige communicatie te versleutelen met protocollen zoals HTTPS (voor web) of FTPS/SFTP (voor FTP), wordt alle data 'in transit' beveiligd. Dit is de industriestandaard voor het beveiligen van netwerkverkeer en voorkomt zowel afluisteren als manipulatie.\n\n2. End-to-End Encryptie (E2EE): Een nog veiligere methode waarbij het bestand al op de computer van de verzender wordt versleuteld en pas op de computer van de ontvanger wordt ontsleuteld. Hierdoor is de data niet alleen tijdens de overdracht veilig, maar kan zelfs de beheerder van de file server de inhoud niet inzien.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 4,
+                  "score": ""
+                },
+                {
+                  "id": "4738f77c-c96a-48a0-843b-a2852471287a",
+                  "title": "Manipuleren van bestand tijdens overdracht",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "Een actieve Man-in-the-Middle aanvaller kan de onversleutelde datastroom van het bestand onderscheppen en de inhoud wijzigen tijdens de upload of download. De ontvanger krijgt dan een corrupt of kwaadaardig bestand, zonder dat dit wordt opgemerkt.",
+                  "mitigation": "1. Transport Layer Security (TLS): TLS biedt 'integrity checks', wat garandeert dat de data niet is gewijzigd tijdens de overdracht.\n\n2.  Integriteitscontrole via Hashes: De verzender berekent een cryptografische hash van het originele bestand en deelt deze veilig met de ontvanger. De ontvanger berekent na download de hash opnieuw en vergelijkt deze om de integriteit te verifiëren.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 7,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 1,
+                "denialOfService": 0
+              }
+            },
+            "labels": [
+              "4. Dowloads File"
+            ],
+            "id": "46a1021e-d6b9-4a09-848d-7ef5fbb1e03b",
+            "source": {
+              "cell": "d16bb34a-aca9-42d3-a4f7-047e3024f370",
+              "port": "cf8c781c-7aab-49d3-b984-5df4d8c78319"
+            },
+            "target": {
+              "cell": "8b8202b2-c52f-4ada-9208-2604b9ca05d7",
+              "port": "4471a26d-ec66-43b1-a355-8e71d6e48cb0"
+            },
+            "vertices": [
+              {
+                "x": 1940,
+                "y": 510
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "3. Sends Login Credentials",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [
+                {
+                  "id": "26b1b7b4-d7f4-419b-83ac-af118bd1a4fb",
+                  "title": "Afluisteren van inloggegevens",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "Als deze verbinding niet versleuteld is (bv. via standaard FTP of HTTP), worden de gebruikersnaam en het wachtwoord als leesbare tekst verstuurd. Een aanvaller op het netwerk (Man-in-the-Middle) kan deze gegevens direct onderscheppen en stelen.",
+                  "mitigation": "1.  Transport Layer Security afdwingen: Implementeer en verplicht het gebruik van een versleuteld protocol voor alle communicatie. Gebruik HTTPS in plaats van HTTP, of FTPS/SFTP in plaats van FTP. Dit versleutelt de data 'in transit', waardoor de inloggegevens niet meer leesbaar zijn voor een afluisteraar.\n\n2.  Multi-Factor Authenticatie implementeren: Voeg een tweede authenticatiestap toe. Zelfs als een aanvaller het wachtwoord steelt, kan hij niet inloggen zonder de tweede factor.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 3,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "tampering": 1,
+                "informationDisclosure": 0,
+                "denialOfService": 0
+              }
+            },
+            "labels": [
+              "3. Sends Login Credentials"
+            ],
+            "id": "301ffda6-d3c6-4e7f-a519-4139286086a4",
+            "source": {
+              "cell": "d16bb34a-aca9-42d3-a4f7-047e3024f370",
+              "port": "b651522f-dbf6-49cc-8216-52f6292b54b3"
+            },
+            "target": {
+              "cell": "8b8202b2-c52f-4ada-9208-2604b9ca05d7",
+              "port": "4471a26d-ec66-43b1-a355-8e71d6e48cb0"
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "2. Uploads file",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [
+                {
+                  "id": "761b5fbd-b170-4481-be3f-368701b37da7",
+                  "title": "Afluisteren van bestandsinhoud",
+                  "status": "Open",
+                  "severity": "Critical",
+                  "type": "Information disclosure",
+                  "description": "Zonder een versleutelde verbinding (zoals TLS) wordt de volledige inhoud van het bestand als leesbare data over het internet verstuurd tijdens de upload en download. Een aanvaller kan dit verkeer passief afluisteren en een kopie van het bestand bemachtigen.",
+                  "mitigation": "1. Transport Layer Security (TLS): Door de volledige communicatie te versleutelen met protocollen zoals HTTPS (voor web) of FTPS/SFTP (voor FTP), wordt alle data in transit beveiligd. Dit is de industriestandaard voor het beveiligen van netwerkverkeer en voorkomt zowel afluisteren als manipulatie.\n\n2. End-to-End Encryptie (E2EE): Een nog veiligere methode waarbij het bestand al op de computer van de verzender wordt versleuteld en pas op de computer van de ontvanger wordt ontsleuteld. Hierdoor is de data niet alleen tijdens de overdracht veilig, maar kan zelfs de beheerder van de file server de inhoud niet inzien.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 2,
+                  "score": ""
+                },
+                {
+                  "id": "e19ddf31-cd62-4bd8-aa59-cbb82bd42457",
+                  "title": "Manipuleren van bestand tijdens overdracht",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "Een actieve Man-in-the-Middle aanvaller kan de onversleutelde datastroom van het bestand onderscheppen en de inhoud wijzigen tijdens de upload of download. De ontvanger krijgt dan een corrupt of kwaadaardig bestand, zonder dat dit wordt opgemerkt.",
+                  "mitigation": "1. Transport Layer Security (TLS): TLS biedt 'integrity checks', wat garandeert dat de data niet is gewijzigd tijdens de overdracht.\n\n2.  Integriteitscontrole via Hashes: De verzender berekent een cryptografische hash van het originele bestand en deelt deze veilig met de ontvanger. De ontvanger berekent na download de hash opnieuw en vergelijkt deze om de integriteit te verifiëren.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 5,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "tampering": 2,
+                "informationDisclosure": 1,
+                "denialOfService": 0
+              }
+            },
+            "labels": [
+              "2. Uploads file"
+            ],
+            "id": "e97499ec-3d81-4057-9f5b-fac4d7f8e78a",
+            "source": {
+              "cell": "f547324c-8a2f-4f57-ab9e-1da5465e85b6",
+              "port": "b651522f-dbf6-49cc-8216-52f6292b54b3"
+            },
+            "target": {
+              "cell": "8b8202b2-c52f-4ada-9208-2604b9ca05d7",
+              "port": "4a3db088-a88f-46c6-b88e-deacebd00e98"
+            },
+            "vertices": [
+              {
+                "x": 920,
+                "y": 570
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "1. Sends Login Credentials",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [
+                {
+                  "id": "ee2e6774-8271-4d0f-8acd-466a75acf84e",
+                  "title": "Afluisteren van inloggegevens",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "Als deze verbinding niet versleuteld is (bv. via standaard FTP of HTTP), worden de gebruikersnaam en het wachtwoord als leesbare tekst verstuurd. Een aanvaller op het netwerk (Man-in-the-Middle) kan deze gegevens direct onderscheppen en stelen.",
+                  "mitigation": "1.  Transport Layer Security afdwingen: Implementeer en verplicht het gebruik van een versleuteld protocol voor alle communicatie. Gebruik HTTPS in plaats van HTTP, of FTPS/SFTP in plaats van FTP. Dit versleutelt de data 'in transit', waardoor de inloggegevens niet meer leesbaar zijn voor een afluisteraar.\n\n2.  Multi-Factor Authenticatie implementeren: Voeg een tweede authenticatiestap toe. Zelfs als een aanvaller het wachtwoord steelt, kan hij niet inloggen zonder de tweede factor.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "tampering": 0,
+                "informationDisclosure": 1,
+                "denialOfService": 0
+              }
+            },
+            "labels": [
+              "1. Sends Login Credentials"
+            ],
+            "id": "a8fbef09-5f83-4317-8e5b-ef8576363b1a",
+            "source": {
+              "cell": "f547324c-8a2f-4f57-ab9e-1da5465e85b6",
+              "port": "cf8c781c-7aab-49d3-b984-5df4d8c78319"
+            },
+            "target": {
+              "cell": "8b8202b2-c52f-4ada-9208-2604b9ca05d7",
+              "port": "4a3db088-a88f-46c6-b88e-deacebd00e98"
+            },
+            "vertices": [
+              {
+                "x": 920,
+                "y": 510
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "diagramTop": 1,
+    "reviewer": "",
+    "threatTop": 9
+  }
+}
